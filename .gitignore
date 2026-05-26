@@ -1,2 +1,7 @@
-README.md
-bruh
+__pycache__/
+*.pyc
+venv/
+bruh/
+v2/
+.env
+*.egg-info/
